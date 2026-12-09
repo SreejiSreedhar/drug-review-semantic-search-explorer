@@ -1,0 +1,122 @@
+[
+  {
+    "id": "battery-1",
+    "topic": "battery",
+    "text": "The fictional laptop lasts all day away from a socket."
+  },
+  {
+    "id": "battery-2",
+    "topic": "battery",
+    "text": "Battery charge runs out quickly during video calls."
+  },
+  {
+    "id": "battery-3",
+    "topic": "battery",
+    "text": "Portable computer has excellent battery endurance."
+  },
+  {
+    "id": "battery-4",
+    "topic": "battery",
+    "text": "The notebook needs frequent recharging."
+  },
+  {
+    "id": "audio-1",
+    "topic": "audio",
+    "text": "Headphones block background noise on the train."
+  },
+  {
+    "id": "audio-2",
+    "topic": "audio",
+    "text": "Earbuds have clear sound and deep bass."
+  },
+  {
+    "id": "audio-3",
+    "topic": "audio",
+    "text": "The headset microphone captures speech clearly."
+  },
+  {
+    "id": "audio-4",
+    "topic": "audio",
+    "text": "Noise cancellation makes commuting quieter."
+  },
+  {
+    "id": "comfort-1",
+    "topic": "comfort",
+    "text": "The office chair supports my lower back."
+  },
+  {
+    "id": "comfort-2",
+    "topic": "comfort",
+    "text": "Adjustable seat height makes the desk chair comfortable."
+  },
+  {
+    "id": "comfort-3",
+    "topic": "comfort",
+    "text": "The cushion feels firm after hours of sitting."
+  },
+  {
+    "id": "comfort-4",
+    "topic": "comfort",
+    "text": "Lumbar support helps with long work sessions."
+  },
+  {
+    "id": "delivery-1",
+    "topic": "delivery",
+    "text": "The parcel arrived ahead of schedule."
+  },
+  {
+    "id": "delivery-2",
+    "topic": "delivery",
+    "text": "Shipping took longer than expected."
+  },
+  {
+    "id": "delivery-3",
+    "topic": "delivery",
+    "text": "Packaging protected the item during transport."
+  },
+  {
+    "id": "delivery-4",
+    "topic": "delivery",
+    "text": "Courier delivered the order promptly."
+  },
+  {
+    "id": "display-1",
+    "topic": "display",
+    "text": "The monitor has crisp text and vivid colours."
+  },
+  {
+    "id": "display-2",
+    "topic": "display",
+    "text": "Screen brightness is sufficient near a window."
+  },
+  {
+    "id": "display-3",
+    "topic": "display",
+    "text": "The display has smooth motion for games."
+  },
+  {
+    "id": "display-4",
+    "topic": "display",
+    "text": "The panel shows accurate colours for editing."
+  },
+  {
+    "id": "keyboard-1",
+    "topic": "keyboard",
+    "text": "Keys are quiet and comfortable to type on."
+  },
+  {
+    "id": "keyboard-2",
+    "topic": "keyboard",
+    "text": "The keyboard has responsive mechanical switches."
+  },
+  {
+    "id": "keyboard-3",
+    "topic": "keyboard",
+    "text": "Typing feels smooth with the compact layout."
+  },
+  {
+    "id": "keyboard-4",
+    "topic": "keyboard",
+    "text": "Backlit keys are visible in a dark room."
+  }
+]

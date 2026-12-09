@@ -1,0 +1,14 @@
+{
+  "queries": 6,
+  "note": "Illustrative authored topic labels, not independent validation",
+  "results": {
+    "TF-IDF": {
+      "precision@3": 0.6666666666666666,
+      "ndcg@3": 0.7551202123295405
+    },
+    "BM25": {
+      "precision@3": 0.6666666666666666,
+      "ndcg@3": 0.7551202123295405
+    }
+  }
+}
