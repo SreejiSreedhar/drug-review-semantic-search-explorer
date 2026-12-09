@@ -10,7 +10,7 @@ st.title('Review Semantic Search Explorer')
 st.caption('Project 6 | NLP and information retrieval research')
 st.info('Educational research only. Live search uses fictional nonmedical product reviews, not patient reviews or medication advice.')
 @st.cache_data
-def report(name): return pd.read_csv(ROOT/'reports'/f'{name}.csv')
+def report(name): return pd.read_csv(ROOT/f'{name}.csv')
 @st.cache_resource
 def lexical(): return Search()
 @st.cache_resource
