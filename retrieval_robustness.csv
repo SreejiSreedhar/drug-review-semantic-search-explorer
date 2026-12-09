@@ -1,0 +1,21 @@
+Method,Query_Variant,Top10_Jaccard
+TF-IDF,Original,1.0
+TF-IDF,Uppercase,1.0
+TF-IDF,Punctuation,1.0
+TF-IDF,Spelling Error,0.42857142857142855
+TF-IDF,Paraphrase,0.0
+BM25,Original,1.0
+BM25,Uppercase,1.0
+BM25,Punctuation,1.0
+BM25,Spelling Error,0.17647058823529413
+BM25,Paraphrase,0.0
+Semantic,Original,1.0
+Semantic,Uppercase,1.0
+Semantic,Punctuation,0.25
+Semantic,Spelling Error,0.1111111111111111
+Semantic,Paraphrase,0.25
+Hybrid,Original,1.0
+Hybrid,Uppercase,1.0
+Hybrid,Punctuation,0.6666666666666666
+Hybrid,Spelling Error,0.17647058823529413
+Hybrid,Paraphrase,0.0

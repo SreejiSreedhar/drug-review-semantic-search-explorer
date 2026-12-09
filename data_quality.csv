@@ -1,0 +1,8 @@
+Metric,Value
+Original records,53766
+Clean records,47766
+Total removed records,6000
+Normalised duplicate reviews removed,5434
+Unique drugs,2532
+Unique conditions,663
+Missing essential fields,0
