@@ -1,6 +1,14 @@
 # Drug Review Semantic Search — Research Explorer
 
-Educational NLP portfolio, developed with AI-assisted implementation. Not a medical recommendation system.
+Educational NLP portfolio. Not a medical recommendation system.
+
+## Live Application
+
+[Launch the Review Semantic Search Explorer](https://drug-review-semantic-search-explorer.streamlit.app/)
+
+The interactive Streamlit application demonstrates TF-IDF, BM25, Sentence Transformer semantic search and hybrid retrieval using independently created fictional nonmedical product reviews.
+
+The live demonstration is separate from the original drug review research and does not provide medication recommendations or medical advice.
 
 ## Original research
 The private research repository uses the Drugs.com Drug Review Dataset formerly listed by UCI. Original source availability and licence are not independently verified. Reference notebook: [choco, Recommendation Medicines by using a review](https://www.kaggle.com/code/chocozzz/recommendation-medicines-by-using-a-review). This release includes only selected aggregate research CSVs, not the original notebook, patient reviews, weights, embeddings or condition-level reports. The original repository remains private. Publication rights for derived aggregate results are not independently established.
