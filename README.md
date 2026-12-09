@@ -28,4 +28,4 @@ streamlit run app.py
 Optional: `python evaluate_demo.py --semantic` evaluates all methods with the actual encoder. Six authored queries and topic labels provide illustrative metrics only. Local tests use a fake encoder for semantic/hybrid plumbing; actual pretrained inference and Streamlit rendering have not been locally tested. No semantic metrics are invented. Original research latency is hardware-dependent and not a production guarantee.
 
 ## Deployment
-Streamlit Community Cloud, main branch, app.py, Python 3.11. Add the actual live URL here after deployment.
+Streamlit Community Cloud, main branch, app.py, Python 3.11.
