@@ -23,8 +23,9 @@ if page=='Overview':
 elif page=='Review Analytics':
     st.subheader('Training-only rating-derived sentiment'); st.bar_chart(report('sentiment_summary').set_index('Sentiment')['Count']); st.dataframe(report('review_length_summary'),hide_index=True)
 elif page=='Sentiment Intelligence':
-    st.write('Ratings are proxy labels, not independently annotated sentiment.'); st.bar_chart(report('sentiment_test_results').set_index('Model')[['Accuracy','Macro_F1']]); st.dataframe(report('sentiment_test_results'),hide_index=True)
-elif page=='Retrieval Model Comparison':
+        st.write('Ratings are proxy labels, not independently annotated sentiment.')
+    st.bar_chart(report('sentiment_test_results').set_index('Model')[['Accuracy','Macro_F1']], stack=False)
+    st.dataframe(report('sentiment_test_results'), hide_index=True)
     st.write('Semantic retrieval was selected on validation NDCG@10, before test evaluation.'); st.bar_chart(report('retrieval_test_results').set_index('Method')['NDCG@10']); st.dataframe(report('retrieval_validation_results'),hide_index=True)
 elif page=='Retrieval Evaluation':
     st.dataframe(report('retrieval_test_results'),hide_index=True); st.bar_chart(report('retrieval_latency').set_index('Method')['Median_Latency_MS']); st.caption('Original 15-query latency benchmark; not production performance.'); st.dataframe(report('retrieval_robustness'),hide_index=True)
